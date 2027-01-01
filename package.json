@@ -15,10 +15,10 @@
   "dependencies": {
     "@fontsource/cantora-one": "5.2.8",
     "@fontsource/noto-naskh-arabic": "5.2.11",
-    "firebase": "13.4.0",
-    "firebase-admin": "14.5.1",
+    "firebase": "13.5.1",
+    "firebase-admin": "14.7.0",
     "leaflet": "1.9.4",
-    "next": "16.4.6",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-leaflet": "5.0.0"
